@@ -34,3 +34,12 @@ Verify the public contact links and review project descriptions, image captions,
 
 ## Responsive galleries
 Project images are presented in horizontal, touch-friendly carousels. Select any image to open the larger image viewer; use Magnify to zoom, arrow controls or keyboard arrows to browse, and Escape to close. Gallery styling is maintained in `style.css`, while behavior is in `gallery.js`.
+
+
+## Selected HCI case studies
+
+- `creative-base-station.html` — Creative Base Station, a research-led community platform concept for Tech TurnUp students.
+- `horizon-farm-credit.html` — Horizon Farm Credit Home & Land research and conceptual staff workspace.
+- `ui-ux-research-design.html` remains as a redirect to `creative-base-station.html` for older links.
+
+The Horizon Farm Credit page uses prototype and presentation images extracted from the supplied Team 2 portfolio deck. Prototype screens are labeled as conceptual and use sample data.

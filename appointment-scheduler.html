@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Appointment Scheduler — a self-service booking experience and calendar-based availability management prototype by Connor Vu.">
+  <title>Appointment Scheduler | Connor Vu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-page scheduler-case-page">
+  <header class="site-header">
+    <nav class="nav container project-nav" aria-label="Project navigation">
+      <a class="logo" href="index.html#top">CV<span>.</span></a>
+      <a class="back" href="index.html#work">← Back to selected work</a>
+    </nav>
+  </header>
+  <main>
+    <section class="project-hero scheduler-hero">
+      <div class="container">
+        <p class="eyebrow">03 — INTERACTION DESIGN / WEB DEVELOPMENT</p>
+        <h1>Appointment<br><em>Scheduler.</em></h1>
+        <p class="project-lede">A self-service appointment booking experience that helps visitors find an open time without coordinating availability manually, while giving an administrator a calendar-based way to maintain the schedule.</p>
+        <figure class="scheduler-hero-image">
+          <img src="assets/case-studies/appointment-scheduler/homepage.png" alt="Appointment Scheduler homepage with a booking call to action and a three-step explanation of the booking process">
+          <figcaption>Appointment Scheduler · Homepage</figcaption>
+        </figure>
+        <div class="scheduler-meta">
+          <div><span>Project type</span><strong>Interactive web application</strong></div>
+          <div><span>Primary users</span><strong>Visitors and administrators</strong></div>
+          <div><span>Platform</span><strong>Responsive browser experience</strong></div>
+          <div><span>Implementation</span><strong>HTML, CSS, and JavaScript</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container scheduler-overview">
+      <div>
+        <p class="eyebrow">Project overview</p>
+        <h2>Make booking and availability easier to manage.</h2>
+      </div>
+      <div class="scheduler-copy">
+        <p>The application is organized around two connected tasks. Visitors need a straightforward way to find and reserve an appointment. Administrators need to review bookings and control which appointment times are offered.</p>
+        <p>The design keeps both tasks in one small web application. The visitor-facing flow moves from date selection to available times and then to a booking form. The admin area uses a monthly calendar to make availability easier to scan and update.</p>
+        <div class="scheduler-stat-row">
+          <div><strong>2</strong><span>main user groups</span></div>
+          <div><strong>5</strong><span>key interface views</span></div>
+          <div><strong>1</strong><span>shared booking workflow</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scheduler-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">01 — Design priorities</p><h2>Keep the next step<br><em>easy to understand.</em></h2></div>
+          <p class="section-intro">The interface is built around a small set of practical priorities rather than adding extra steps to a task that should be quick.</p>
+        </div>
+        <div class="scheduler-priority-grid">
+          <article><span>01 / FIND</span><h3>Make open dates visible.</h3><p>Visitors should be able to distinguish dates with available appointment times and move between months without losing their place.</p></article>
+          <article><span>02 / BOOK</span><h3>Keep the booking flow short.</h3><p>Date selection, time selection, and visitor details are grouped into a clear sequence. Unavailable times are not offered as selectable options.</p></article>
+          <article><span>03 / MANAGE</span><h3>Give administrators a useful overview.</h3><p>A month view provides a quick sense of where availability exists, while a selected-day panel keeps the controls focused.</p></article>
+          <article><span>04 / INCLUDE</span><h3>Support keyboard and assistive technology use.</h3><p>Labels, focus states, descriptive control names, selected states, and status announcements help make dynamic interactions easier to follow.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scheduler-dark">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 — Visitor experience</p><h2>From calendar<br><em>to confirmation.</em></h2></div>
+          <p class="section-intro">The main booking flow gives visitors the information they need at each step, without asking them to check a separate availability list.</p>
+        </div>
+        <div class="scheduler-feature">
+          <figure><img src="assets/case-studies/appointment-scheduler/scheduler.png" alt="Appointment scheduling page showing a monthly date picker beside the available appointment times and booking form"><figcaption>Scheduling page · Calendar and booking form</figcaption></figure>
+          <div class="scheduler-feature-copy">
+            <span>FEATURE 01 · DATE AND TIME SELECTION</span>
+            <h3>Choose a date, then see its open times.</h3>
+            <p>The calendar is the starting point. Dates without available times and dates in the past are disabled, helping visitors focus on valid choices. After a date is selected, the available appointment times appear alongside the booking form.</p>
+            <p>Visitors can also use <strong>Previous Available</strong> and <strong>Next Available</strong> to jump between dates that have open appointments instead of checking each day manually.</p>
+          </div>
+        </div>
+        <div class="scheduler-feature scheduler-feature-reverse">
+          <figure><img src="assets/case-studies/appointment-scheduler/date_slot_controls.png" alt="Close-up of the date calendar and appointment time controls, including navigation to previous and next available dates"><figcaption>Date navigation and time-slot controls</figcaption></figure>
+          <div class="scheduler-feature-copy">
+            <span>FEATURE 02 · AVAILABILITY FEEDBACK</span>
+            <h3>Make the available choices clear.</h3>
+            <p>Time slots are presented as individual controls. Selecting a time updates its selected state, and the booking action stays unavailable until a valid date and time have been chosen.</p>
+            <p>Before saving, the application checks availability again in the current browser so a time that has become unavailable is not silently booked.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scheduler-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 — Appointment management</p><h2>Keep bookings<br><em>in reach.</em></h2></div>
+          <p class="section-intro">The booking experience continues after confirmation. Visitors can return to review their saved appointments and cancel one they no longer need.</p>
+        </div>
+        <div class="scheduler-feature scheduler-feature-light">
+          <figure><img src="assets/case-studies/appointment-scheduler/appointments.png" alt="My Appointments page showing saved appointment details, status, and a cancellation action"><figcaption>My Appointments · Booking details and status</figcaption></figure>
+          <div class="scheduler-feature-copy">
+            <span>FEATURE 03 · MY APPOINTMENTS</span>
+            <h3>Review or cancel a booking.</h3>
+            <p>The appointments page lists active bookings and separates cancelled appointments. Each entry displays its date, time, and relevant details, with a cancellation action for active bookings.</p>
+            <p>Keeping this information inside the application gives visitors a place to return to instead of relying only on the initial confirmation message.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scheduler-dark">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">04 — Admin experience</p><h2>Manage the schedule<br><em>from a calendar.</em></h2></div>
+          <p class="section-intro">The admin area combines a booking overview with controls for maintaining open appointment times.</p>
+        </div>
+        <div class="scheduler-feature">
+          <figure><img src="assets/case-studies/appointment-scheduler/admin.png" alt="Admin dashboard showing booking summary metrics, all appointments, and a monthly availability calendar"><figcaption>Admin dashboard · Booking overview and availability</figcaption></figure>
+          <div class="scheduler-feature-copy">
+            <span>FEATURE 04 · ADMIN DASHBOARD</span>
+            <h3>See the schedule at a glance.</h3>
+            <p>Summary metrics show total bookings, upcoming appointments, and open slots. The dashboard also provides an administrative list of appointments and a monthly calendar for availability management.</p>
+            <p>Dates with free appointment times are visually marked. Selecting a date opens its time-slot details, where an administrator can add a new time or remove an existing open time. Deleting a time requires confirmation, and a time with an active booking is protected from deletion.</p>
+          </div>
+        </div>
+        <div class="scheduler-admin-rules">
+          <div><strong>Month view</strong><span>Scan dates with open appointment times.</span></div>
+          <div><strong>Selected-day details</strong><span>Review and edit the time slots for one date.</span></div>
+          <div><strong>Booking protection</strong><span>Keep a time with an active booking from being deleted.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section scheduler-section">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">05 — Interaction and accessibility</p><h2>Make dynamic controls<br><em>easier to follow.</em></h2></div>
+          <p class="section-intro">Calendar and time-slot interfaces change as people interact with them, so the implementation includes additional cues for keyboard and screen-reader users.</p>
+        </div>
+        <div class="scheduler-access-grid">
+          <article><span>KEYBOARD</span><h3>Visible focus and skip navigation.</h3><p>A skip-to-content link, visible keyboard focus outlines, and focus return after calendar or time controls refresh help users move through the page.</p></article>
+          <article><span>SCREEN READERS</span><h3>Names and selected states.</h3><p>Generated date and time buttons have descriptive accessible names and expose their selected state. Form fields have explicit labels, and navigation landmarks are named.</p></article>
+          <article><span>STATUS UPDATES</span><h3>Announce important changes.</h3><p>Live status regions communicate date changes and booking feedback. Cancellation controls include appointment details in their accessible names.</p></article>
+          <article><span>MOTION</span><h3>Respect reduced-motion settings.</h3><p>The motion setup skips animations when the visitor has enabled reduced motion, while retaining the underlying interface feedback.</p></article>
+        </div>
+        <p class="scheduler-note">These are implemented accessibility improvements, not a claim of WCAG certification. The prototype still needs further keyboard-only and screen-reader testing.</p>
+      </div>
+    </section>
+
+    <section class="section scheduler-reflection">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">06 — Implementation and limitations</p><h2>A working prototype<br><em>with clear trade-offs.</em></h2></div>
+          <p class="section-intro">The application is intentionally lightweight and can be hosted as a static site, but that choice limits how data and administrator access work.</p>
+        </div>
+        <div class="scheduler-tech-grid">
+          <div><span>HTML</span><p>Defines the page structure, forms, navigation, calendar containers, and content.</p></div>
+          <div><span>CSS</span><p>Controls layout, visual styling, responsive behavior, and visible focus states.</p></div>
+          <div><span>JAVASCRIPT</span><p>Handles calendar rendering, availability checks, booking, cancellation, and admin interactions.</p></div>
+          <div><span>LOCAL STORAGE</span><p>Stores changes in the current browser so they persist after refreshes on that browser.</p></div>
+        </div>
+        <div class="scheduler-limitations">
+          <h3>What the current prototype does not solve</h3>
+          <p><strong>Data is browser-local.</strong> Appointments and availability are stored in localStorage. Changes are not shared automatically between visitors, administrators, browsers, or devices.</p>
+          <p><strong>Admin access is a demonstration gate.</strong> The static-site login checks credentials in the browser. The credentials are publicly accessible and the check can be bypassed, so it is not secure authentication and should not protect real or sensitive data.</p>
+          <p><strong>Server-side conflict prevention is not available.</strong> The application rechecks availability before saving in the current browser, but a shared backend would be needed for reliable multi-user booking conflict checks.</p>
+        </div>
+        <div class="scheduler-next">
+          <h3>Potential next steps</h3>
+          <p>A backend database could make appointments and availability consistent across devices. Secure server-side authentication and authorization would replace the demonstration login, while rescheduling and stronger server-side conflict checks could extend the booking workflow.</p>
+        </div>
+        <div class="scheduler-links">
+          <a class="button primary" href="https://connorvu-umd.github.io/INST630/finalproject/" target="_blank" rel="noopener">View the live application <span>↗</span></a>
+          <a class="button secondary" href="https://connorvu-umd.github.io/INST630/finalproject/admin.html" target="_blank" rel="noopener">Admin demo <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Connor V</span><span>HCI · Interaction Design · Web Development</span><a href="index.html#work">Back to work ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
